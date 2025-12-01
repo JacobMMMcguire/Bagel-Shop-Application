@@ -1,0 +1,19 @@
+************* BAGEL SHOP*************
+2025-10-22T15:29:27.911700100
+Item:			Qty	Amount
+White Bagel		1	1.25
+Regular Coffee	1	1.25
+
+Toppings:
+
+Cream Cheese		$.50
+Butter				$.25
+Blueberry Jam		$.75
+Raspberry Jam		$.75
+
+
+				-----------
+Pretax Total		4.75
+Sales Tax 13%		0.62
+Total Sale   		5.37
+*********THANK YOU FOR YOUR ORDER*********

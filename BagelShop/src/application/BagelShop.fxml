@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="scenePane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.Controller">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1f93ff3b" height="164.0" layoutX="-2.0" layoutY="46.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="45.0" layoutX="-9.0" layoutY="-3.0" stroke="BLACK" strokeType="INSIDE" width="615.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1f93ff3b" height="154.0" layoutX="301.0" layoutY="214.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1f93ff3b" height="154.0" layoutX="-2.0" layoutY="214.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1f93ff3b" height="164.0" layoutX="301.0" layoutY="46.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="27.0" layoutX="-2.0" layoutY="33.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="27.0" layoutX="300.0" layoutY="33.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="27.0" layoutX="301.0" layoutY="200.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="27.0" layoutX="-2.0" layoutY="201.0" stroke="BLACK" strokeType="INSIDE" width="304.0" />
+      <Label layoutX="17.0" layoutY="36.0" prefHeight="20.0" prefWidth="43.0" text="Bagel" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="316.0" layoutY="37.0" text="Coffee" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="204.0" prefHeight="20.0" prefWidth="74.0" text="Toppings" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="321.0" layoutY="203.0" text="Total" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="39.0" layoutX="-8.0" layoutY="364.0" stroke="BLACK" strokeType="INSIDE" width="615.0" />
+      <Label layoutX="238.0" prefHeight="27.0" prefWidth="128.0" text="Print Reciept" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnCalculate" layoutX="319.0" layoutY="369.0" mnemonicParsing="false" onAction="#btnCalculate_Click" text="Calculate Total" />
+      <Button fx:id="btnReset" layoutX="418.0" layoutY="369.0" mnemonicParsing="false" onAction="#resetForm" text="Reset Form" />
+      <Button fx:id="btnExit" layoutX="499.0" layoutY="369.0" mnemonicParsing="false" onAction="#btnExit_Click" text="Exit System" />
+      <RadioButton fx:id="radBagelNone" layoutX="13.0" layoutY="78.0" mnemonicParsing="false" onAction="#resetBagels" text="None">
+         <font>
+            <Font size="14.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="bagel" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="radWhite" layoutX="13.0" layoutY="106.0" mnemonicParsing="false" onAction="#setWhiteQuantity" text="White ($1.25)" toggleGroup="$bagel">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="radWheat" layoutX="13.0" layoutY="134.0" mnemonicParsing="false" onAction="#setWheatQuantity" text="Whole Wheat ($1.50)" toggleGroup="$bagel">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <Label layoutX="224.0" layoutY="80.0" text="Qty:">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="whiteQuantity" layoutX="216.0" layoutY="103.0" prefHeight="26.0" prefWidth="43.0" />
+      <TextField fx:id="wheatQuantity" layoutX="216.0" layoutY="131.0" prefHeight="26.0" prefWidth="43.0" />
+      <RadioButton fx:id="radCoffeeNone" layoutX="310.0" layoutY="78.0" mnemonicParsing="false" onAction="#resetCoffee" text="None">
+         <font>
+            <Font size="14.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="coffee" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="radCoffeeRegular" layoutX="310.0" layoutY="106.0" mnemonicParsing="false" onAction="#setRegularCoffeeQuantity" text="Regular ($1.25)" toggleGroup="$coffee">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="radCappaccino" layoutX="310.0" layoutY="134.0" mnemonicParsing="false" onAction="#setCappaccinoQuantity" text="Cappaccino ($2.00)" toggleGroup="$coffee">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="radCafeAuLait" layoutX="310.0" layoutY="163.0" mnemonicParsing="false" onAction="#setCafeAuLaitQuantity" text="Cafe Au Lait ($1.75)" toggleGroup="$coffee">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <TextField fx:id="regularCoffeeQuantity" layoutX="515.0" layoutY="103.0" prefHeight="26.0" prefWidth="43.0" />
+      <TextField fx:id="cappaccinoQuantity" layoutX="515.0" layoutY="131.0" prefHeight="26.0" prefWidth="43.0" />
+      <TextField fx:id="cafeAuLaitQuantity" layoutX="515.0" layoutY="159.0" prefHeight="26.0" prefWidth="43.0" />
+      <Label layoutX="525.0" layoutY="79.0" text="Qty:">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <CheckBox fx:id="chkCreamCheese" layoutX="19.0" layoutY="251.0" mnemonicParsing="false" text="Cream Cheese ($.50)">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="chkButter" layoutX="19.0" layoutY="271.0" mnemonicParsing="false" text="Butter ($.25)">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="chkBlueberryJam" layoutX="19.0" layoutY="291.0" mnemonicParsing="false" text="Blueberry Jam ($.75)">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="chkPeachJelly" layoutX="19.0" layoutY="332.0" mnemonicParsing="false" text="Peach Jelly ($.75)">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="chkRaspberryJam" layoutX="19.0" layoutY="312.0" mnemonicParsing="false" text="Raspberry Jam ($.75)">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </CheckBox>
+      <Label layoutX="328.0" layoutY="252.0" text="Subtotal:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="328.0" layoutY="282.0" text="Sales Tax (13%):">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="328.0" layoutY="313.0" text="Total Sale:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSubtotal" layoutX="495.0" layoutY="251.0" text="\$0.00">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSalesTax" layoutX="496.0" layoutY="282.0" text="\$0.00">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblTotalSale" layoutX="496.0" layoutY="313.0" text="\$0.00">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnCalculate1" layoutX="22.0" layoutY="369.0" mnemonicParsing="false" onAction="#printRecieptFile" text="Print Reciept File" />
+      <Button fx:id="btnCalculate11" layoutX="133.0" layoutY="369.0" mnemonicParsing="false" onAction="#printRecieptPrinter" text="Print Reciept Printer" />
+   </children>
+</AnchorPane>
